@@ -1,0 +1,40 @@
+<div class="w-full h-full bg-white flex flex-col">
+    <header class="w-full px-8 py-6 border-b border-gray-200">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <div class="text-2xl font-bold text-black">{{companyName}}</div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#" class="text-gray-600 hover:text-black transition-colors">About</a>
+                <a href="#" class="text-gray-600 hover:text-black transition-colors">Services</a>
+                <a href="#" class="text-gray-600 hover:text-black transition-colors">Contact</a>
+            </nav>
+            <button class="bg-black text-white px-6 py-2 rounded hover:bg-gray-800 transition-colors">
+                Get Started
+            </button>
+        </div>
+    </header>
+
+    <main class="flex-1 flex items-center justify-center px-8">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-3xl md:text-7xl font-bold text-black mb-6 leading-tight" style="font-family: 'Permanent Marker', cursive; font-weight: 400; font-style: normal;">
+                {{heading}}
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-600 mb-8 max-w-2xl mx-auto leading-relaxed">
+                {{description}}
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="bg-black text-white px-8 py-4 rounded-lg hover:bg-gray-800 transition-colors font-semibold">
+                    Start Free Trial
+                </button>
+                <button class="border-2 border-black text-black px-8 py-4 rounded-lg hover:bg-black hover:text-white transition-colors font-semibold">
+                    Learn More
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="w-full px-8 py-6 border-t border-gray-200">
+        <div class="max-w-6xl mx-auto text-center text-gray-500 text-sm">
+            © 2024 {{companyName}}. All rights reserved.
+        </div>
+    </footer>
+</div>

@@ -1,0 +1,21 @@
+{{> header }}
+
+<h2 style="color: red">{{title}}</h2>
+
+{{#each people}}
+    <p>{{this}}</p>
+{{/each}}
+
+{{#each people}}
+    <p>{{.}}</p>
+{{/each}}
+
+{{#each people as | value key |}}
+    <p>{{value}}</p>
+{{/each}}
+
+{{#each users}}
+    {{this.username}} - {{this.email}}
+{{/each}}
+
+{{calculate 4}}
